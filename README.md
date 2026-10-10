@@ -11,9 +11,10 @@ A modern, full-stack web application template built with **Astro**, **React**, a
 - **Styling:** [styled-components](https://styled-components.com/) and direct style objects (CSS-in-JS)
 - **Database:** PostgreSQL with [Kysely](https://kysely.dev/) (Type-safe SQL query builder)
 - **Testing:** [Vitest](https://vitest.dev/)
-- **Form Handling:** [React Hook Form](https://react-hook-form.com/)
+- **Form Handling:** [Mantine Form](https://mantine.dev/form/package/)
 - **Validation:** [Zod](https://zod.dev/)
-- **State Management:** [Zustand](https://zustand.docs.pmnd.rs/) and [Nano Stores](https://github.com/nanostores/nanostores)
+- **State Management:** [Zustand](https://zustand.docs.pmnd.rs/) 
+- **Cross island Stores:** [Nano Stores](https://github.com/nanostores/nanostores)
 - **Data Fetching:** [@tanstack/react-query](https://tanstack.com/query/latest)
 - **Formatting:** [Biome](https://biomejs.dev/)
 
