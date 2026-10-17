@@ -5,38 +5,37 @@
     "scripts": {
         "dev": "astro dev",
         "build": "astro build",
-        "preview": "astro preview",
+        "start": "astro preview",
         "astro": "astro",
         "test": "vitest",
-        "start": "astro preview",
         "kysely-codegen": "kysely-codegen --out-file ./src/models/types.ts",
         "lint": "biome check --write src"
     },
     "dependencies": {
-        "@astrojs/node": "^11.1.7",
+        "@astrojs/node": "^11.1.8",
         "@astrojs/react": "^6.0.6",
-        "@mantine/core": "^9.7.1",
-        "@mantine/form": "^9.7.1",
-        "@mantine/hooks": "^9.7.1",
-        "@tanstack/react-query": "^5.104.1",
+        "@mantine/core": "^9.7.2",
+        "@mantine/form": "^9.7.2",
+        "@mantine/hooks": "^9.7.2",
+        "@tanstack/react-query": "^5.104.3",
         "@types/pg": "^8.23.1",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.1.2",
-        "astro": "^7.3.8",
+        "astro": "^7.4.0",
         "happy-dom": "^20.14.6",
         "kysely": "^0.29.6",
         "nanostores": "^1.5.5",
         "pg": "^8.23.1",
-        "react": "^19.3.0",
-        "react-dom": "^19.3.0",
-        "styled-components": "^6.5.3",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "styled-components": "^6.6.0",
         "wouter": "^3.13.0",
         "zustand": "^5.0.15"
     },
     "devDependencies": {
         "@biomejs/biome": "^2.5.15",
         "kysely-codegen": "^0.20.0",
-        "vitest": "^5.0.3"
+        "vitest": "^5.0.5"
     }
 }
