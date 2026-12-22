@@ -13,7 +13,7 @@ A modern, full-stack web application template built with **Astro**, **React**, a
 - **Testing:** [Vitest](https://vitest.dev/)
 - **Form Handling:** [Mantine Form](https://mantine.dev/form/package/)
 - **Validation:** [Zod](https://zod.dev/)
-- **State Management:** [Zustand](https://zustand.docs.pmnd.rs/) 
+- **State Management:** [Zustand](https://zustand.docs.pmnd.rs/)
 - **Cross island Stores:** [Nano Stores](https://github.com/nanostores/nanostores)
 - **Data Fetching:** [@tanstack/react-query](https://tanstack.com/query/latest)
 - **Formatting:** [Biome](https://biomejs.dev/)
@@ -97,6 +97,7 @@ The app will be available at `http://localhost:8080`.
 │   ├── actions/     # Server actions (Zod validation, etc.)
 │   ├── assets/      # Source assets (images, fonts)
 │   ├── components/  # React components
+│   ├── core/        # Reusable functions without side effect
 │   ├── integrations/# Third-party integrations (DB connection)
 │   ├── layouts/     # Astro layouts
 │   ├── models/      # TypeScript types (DB schema)
