@@ -12,17 +12,17 @@
         "lint": "biome check --write src"
     },
     "dependencies": {
-        "@astrojs/node": "^11.2.1",
+        "@astrojs/node": "^11.2.2",
         "@astrojs/react": "^6.0.6",
-        "@mantine/core": "^9.9.1",
-        "@mantine/form": "^9.9.1",
-        "@mantine/hooks": "^9.9.1",
+        "@mantine/core": "^9.9.2",
+        "@mantine/form": "^9.9.2",
+        "@mantine/hooks": "^9.9.2",
         "@tanstack/react-query": "^5.108.9",
         "@types/pg": "^8.23.1",
         "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
-        "@vitejs/plugin-react": "^6.3.1",
-        "astro": "^7.5.2",
+        "@vitejs/plugin-react": "^6.4.0",
+        "astro": "^7.5.3",
         "happy-dom": ">=21.0.4",
         "kysely": "^0.29.10",
         "nanostores": "^1.5.5",
@@ -31,10 +31,10 @@
         "react-dom": "^19.3.1",
         "styled-components": "^6.7.0",
         "wouter": "^3.13.0",
-        "zustand": "^5.1.0"
+        "zustand": "^5.1.1"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.11",
+        "@biomejs/biome": "^2.6.12",
         "kysely-codegen": "^0.20.0",
         "vitest": "^5.1.2"
     }
